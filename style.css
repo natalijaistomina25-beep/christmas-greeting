@@ -1,0 +1,9 @@
+.card-image {
+    width:   100%;
+    border-radius: 10px;
+    margin: 15px 0;
+}
+.card {
+    background-color: white;
+    text-align: center;
+}
